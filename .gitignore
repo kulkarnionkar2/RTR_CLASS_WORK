@@ -1,0 +1,23 @@
+# Ignore everything by default
+*
+
+# ...but still look inside folders
+!*/
+
+# Keep the ignore file itself
+!.gitignore
+
+# Source, build scripts, resources
+!*.bat
+!*.c
+!*.obj
+!*.rc
+!*.ico
+
+# Output screenshots / short videos
+!*.png
+!*.jpg
+!*.jpeg
+!*.gif
+!*.mp4
+!*.webm
